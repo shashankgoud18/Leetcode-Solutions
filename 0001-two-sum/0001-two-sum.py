@@ -10,16 +10,33 @@ class Solution:
         # return []
 
         #Optimal 
-        hmap = {}
-        for i in range(len(nums)):
-            need = target - nums[i] 
+        # hmap = {}
+        # for i in range(len(nums)):
+        #     need = target - nums[i] 
 
-            if need in hmap:
-                return [hmap[need],i]
+        #     if need in hmap:
+        #         return [hmap[need],i]
             
-            hmap[nums[i]] = i
+        #     hmap[nums[i]] = i
         
-        return []
+        # return []
 
+        #Without hashmap
+        arr = [(num,i) for i,num in enumerate(nums)]
+        arr.sort()
+
+        left = 0
+        right = len(arr)-1
+
+        while left < right:
+            summ = arr[left][0] + arr[right][0]
+            if summ == target:
+                return [arr[left][1],arr[right][1]]
+            elif summ < target:
+                left += 1 
+            else:
+                right -= 1 
+        return []
+            
 
         
