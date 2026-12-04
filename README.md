@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1548-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1548-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1552-magnetic-force-between-two-balls](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [1664-ways-to-make-a-fair-array](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1004-max-consecutive-ones-iii](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-max-consecutive-ones-iii](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1046-max-consecutive-ones-iii) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
+| [1664-ways-to-make-a-fair-array](https://github.com/shashankgoud18/Leetcode-Solutions/tree/master/1664-ways-to-make-a-fair-array) |
 ## Greedy
 |  |
 | ------- |
